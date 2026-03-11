@@ -23,7 +23,7 @@ class ProductFactory extends Factory
             'stock' => random_int(1, 10),
             'price' =>rand(200, 2000)
 
-            //
+            //hola
         ];
     }
 }
